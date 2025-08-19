@@ -1,0 +1,7 @@
+path: ./datasets/fire_person
+
+train: images/train
+val: images/validation
+
+nc: 1
+names: ['fire']
